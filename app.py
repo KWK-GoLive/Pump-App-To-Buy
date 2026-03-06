@@ -55,8 +55,8 @@ def calculate_pump_installed_cost(p_shaft_kw, cepci_current=800.0):
 
 # --- Web App Interface ---
 st.set_page_config(page_title="Pump Performance Model", layout="wide")
-st.title("Pedagogical Pump Performance & Cost Model")
-st.markdown("Analyze theoretical centrifugal pump curves and estimate bare module costs based on fundamental thermodynamic scaling.")
+st.title("Pump Performance & Cost - To Buy a New One")
+st.markdown("Generate theoretical centrifugal pump curves and estimate bare module costs based on fundamental thermodynamic scaling.")
 
 # Sidebar Inputs
 st.sidebar.header("Operating Parameters")
@@ -112,3 +112,4 @@ with col_data:
     st.subheader("Tabular Data")
 
     st.dataframe(curve_data, height=400)
+
